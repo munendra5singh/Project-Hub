@@ -196,5 +196,14 @@ const projectsData = [
   technologies: ["HTML", "CSS", "JavaScript"],
   image: "https://lemonlearning.com/hubfs/Imported_Blog_Media/CRM-1-scaled-2.jpg",
   liveUrl: "projects/crm/index.html"
+},
+  {
+  id: 23,
+  name: "Royal Card",
+  description: "Explore the Royal Card website with an elegant design and interactive user experience.",
+  category: "Websites",
+  technologies: ["HTML", "CSS", "JavaScript"],
+  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMo2OAPaKfECzBkBHiauE2PM0H8ih-A2SoAFCi2YPmCQ&s=10",
+  liveUrl: "https://munendra5singh.github.io/royal-card/"
 }
 ];
