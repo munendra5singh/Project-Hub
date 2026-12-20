@@ -203,7 +203,7 @@ const projectsData = [
   description: "Explore the Royal Card website with an elegant design and interactive user experience.",
   category: "Websites",
   technologies: ["HTML", "CSS", "JavaScript"],
-  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMo2OAPaKfECzBkBHiauE2PM0H8ih-A2SoAFCi2YPmCQ&s=10",
-  liveUrl: "https://munendra5singh.github.io/royal-card/"
+  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1KokiW7QXD2mIEjZt7dlxNPU2dhaH0bGacFgvoDXjSQ&s",
+  liveUrl: "https://munendra5singh.github.io/royal-invite/"
 }
 ];
